@@ -1,0 +1,1 @@
+ - You also need to make sure that your claim is submitted in the correct way – this is why it is vital you contact specialist cosmetic surgery solicitors as soon as you can after the incident occurs. Your compensation claim will depend on the extent of your injuries, the type of injury, and the circumstances under which the injury took place.
